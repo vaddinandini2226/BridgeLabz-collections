@@ -6,7 +6,7 @@ public class EmployeeUC7 {
 	final static int WAGE_PER_DAY=20;
 	final static  int WORKING_HOURS=8;
 	
-//	class Methods 
+//	class Methods      
 	
 	static int  calculateWage()
 	{
@@ -16,5 +16,5 @@ public class EmployeeUC7 {
 		// TODO Auto-generated method stub
 		System.out.println("Day wage: "+calculateWage());
 	}
-
+ 
 }
