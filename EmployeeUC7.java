@@ -16,5 +16,5 @@ public class EmployeeUC7 {
 		// TODO Auto-generated method stub
 		System.out.println("Day wage: "+calculateWage());
 	}
- 
 }
+ 
